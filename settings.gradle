@@ -1,0 +1,2 @@
+rootProject.name = 'RajaTravelsApp'
+include ':app'
